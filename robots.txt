@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# DUSKARA SMP — https://duskarasmp.github.io/
+Sitemap: https://duskarasmp.github.io/sitemap.xml
