@@ -80,6 +80,12 @@ h1,h2,h3,p,ul,ol{margin:0}
 ul,ol{padding:0;list-style:none}
 a{color:inherit;text-decoration:none}
 .mono{font-family:var(--mono);direction:ltr;unicode-bidi:isolate}
+.cmd{font-family:var(--mono);font-size:.92em;direction:ltr;unicode-bidi:isolate;display:inline-block;color:#ffe6ad}
+.chip b{unicode-bidi:isolate;direction:ltr}
+#live{unicode-bidi:isolate}
+.steps-list code{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.brand-text{display:flex;flex-direction:column;line-height:1.22}
+.pill{unicode-bidi:isolate}
 .kicker{
   font-family:var(--mono);font-size:11px;letter-spacing:.28em;text-transform:uppercase;
   color:var(--copper);display:flex;align-items:center;gap:10px;
@@ -369,7 +375,7 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line)}
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.6l2.6 5.6 6.1.9-4.4 4.3 1 6.1L12 16.6 6.7 19.5l1-6.1L3.3 9.1l6.1-.9z" fill="#e11d2e"/><path d="M12 7.4l1.5 3.2 3.5.5-2.5 2.5.6 3.5L12 15.5z" fill="#f0b429"/></svg>
       </span>
-      <span>
+      <span class="brand-text">
         <span class="brand-name">REKOEGYMC</span>
         <span class="brand-sub">سيرفر ماين كرافت</span>
       </span>
@@ -445,11 +451,11 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line)}
         <h3>الحياة العادية</h3>
         <p class="tagline">سيرفايفل باقتصاد وأرينات وبوت PvP في اللوبي.</p>
         <ul>
-          <li><b>/rtp</b> بينقلك بعيد في عالم سيرفايفل كبير عشان تبني من غير ما حد يلاقيك.</li>
-          <li><b>/shop</b> تبيع فيه خاماتك، و<b>/shardshop</b> تشتري منه جير ماكس وإيليترا وتوتيم ومايس.</li>
-          <li>شاردز من الموبات، ومن <b>/afk</b> كل ٣٠ ثانية، و<b>/daily</b> كل يوم.</li>
-          <li>بيوتك بـ<b>/home</b>، وفلوسك بـ<b>/balance</b> و<b>/baltop</b>.</li>
-          <li>لوبي PvP فيه أرينات ودويليات وتير من LT5 لحد HT1.</li>
+          <li>أمر <span class="cmd">/rtp</span> بينقلك بعيد في عالم سيرفايفل كبير عشان تبني من غير ما حد يلاقيك</li>
+          <li>في <span class="cmd">/shop</span> تبيع خاماتك، ومن <span class="cmd">/shardshop</span> تشتري جير ماكس وإيليترا وتوتيم ومايس</li>
+          <li>شاردز من الموبات، ومن <span class="cmd">/afk</span> كل 30 ثانية، و<span class="cmd">/daily</span> كل يوم</li>
+          <li>بيوتك بـ<span class="cmd">/home</span>، وفلوسك بـ<span class="cmd">/balance</span> و<span class="cmd">/baltop</span></li>
+          <li>لوبي PvP فيه أرينات ودويليات، وتير من LT5 لحد HT1</li>
         </ul>
         <div class="game-foot">عالمك وبيوتك وفلوسك هنا مش بتتحرك لجيم LIFE STEAL.</div>
       </article>
@@ -459,12 +465,12 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line)}
         <h3>القلوب</h3>
         <p class="tagline">عالم تاني خالص، واللعبة كلها على القلوب.</p>
         <ul>
-          <li>عالم سيرفايفل <b>لوحده</b> غير عالم SMP، و<b>/rtp</b> بتاعه بيوديك فيه، مفيش خلط بينهم.</li>
-          <li>كل واحد بيدخل بـ<b>١٠ قلوب</b>.</li>
-          <li>تقتل حد؟ تاخد قلبه في الانفنتوري. تمسك القلب وتعمل كليك يمين، يتضاف على قلوبك.</li>
-          <li>تموت؟ تنزل قلب، وأغراضك تقع، وترجع سبون LIFE STEAL بقلب أقل.</li>
-          <li>قلوبك خلصت؟ <b>مفيش دخول LIFE STEAL تاني</b>.</li>
-          <li>الفلوس والشاردز والبيوت هنا منفصلين لوحدهم برضه.</li>
+          <li>عالم سيرفايفل <b>لوحده</b> غير عالم SMP، وأمر <span class="cmd">/rtp</span> بتاعه بيوديك فيه، ومفيش خلط بينهم</li>
+          <li>كل واحد بيدخل بـ<b>10 قلوب</b></li>
+          <li>تقتل حد؟ تاخد قلبه في الانفنتوري. تمسك القلب وتعمل كليك يمين، يتضاف على قلوبك</li>
+          <li>تموت؟ تنزل قلب، وأغراضك تقع، وترجع سبون LIFE STEAL بقلب أقل</li>
+          <li>قلوبك خلصت؟ <b>مفيش دخول LIFE STEAL تاني.</b></li>
+          <li>الفلوس والشاردز والبيوت هنا منفصلين لوحدهم برضه</li>
         </ul>
         <div class="game-foot">الجيم بتاع اللي بيحب يخاطر: كل قلب بتاخده من حد هو قلب ناقص منه.</div>
       </article>
@@ -499,21 +505,21 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line)}
         <ol class="steps-list">
           <li>افتح ماين كرافت واختار <b>Play</b>.</li>
           <li>روح على <b>Servers</b> واضغط <b>Add Server</b>.</li>
-          <li>الاسم: <code>REKOEGYMC</code></li>
-          <li>Address: <code>rekoegymc.mcsh.gg</code></li>
-          <li>Port: <code>19132</code></li>
+          <li>الاسم <code>REKOEGYMC</code></li>
+          <li>العنوان <code>rekoegymc.mcsh.gg</code></li>
+          <li>البورت <code>19132</code></li>
           <li>ادخل، وأول مرة سجّل باسورد في البوكس اللي هيظهرلك.</li>
         </ol>
         <div class="note">على الموبايل محتاج تكون مسجّل بحساب <b>Xbox Live</b>، وماين كرافت عندك يكون محدّث.</div>
       </div>
 
       <div class="panel reveal">
-        <div class="panel-head"><h3>جافا · كمبيوتر</h3><span class="pill red">Java 1.16.2+</span></div>
+        <div class="panel-head"><h3>جافا · كمبيوتر</h3><span class="pill red" dir="ltr">Java 1.16.2+</span></div>
         <ol class="steps-list">
           <li>افتح ماين كرافت <b>Java</b> نسخة 1.16.2 أو أحدث.</li>
-          <li><b>Multiplayer</b> ← <b>Add Server</b>.</li>
-          <li>Server Name: <code>REKOEGYMC</code></li>
-          <li>Server Address: <code>rekoegymc.mcsh.gg</code></li>
+          <li><span dir="ltr"><b>Multiplayer</b> → <b>Add Server</b></span></li>
+          <li>اسم السيرفر <code>REKOEGYMC</code></li>
+          <li>عنوان السيرفر <code>rekoegymc.mcsh.gg</code></li>
           <li>اضغط <b>Join Server</b>، وأول مرة سجّل باسورد في البوكس.</li>
         </ol>
         <div class="note">الصوت في اللعبة على جافا بس: محتاج مود <b>Simple Voice Chat 2.6</b> أو أحدث في اللانشر. البيدروك مفيهوش صوت.</div>
@@ -555,7 +561,7 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line)}
       </div>
     </div>
     <p class="foot-owner">صاحب السيرفر <b>rekoegysmp</b></p>
-    <p class="foot-note">العنوان: rekoegymc.mcsh.gg · جافا 1.16.2+ · بيدروك بورت 19132 · كراكد مسموح</p>
+    <p class="foot-note">العنوان <span class="cmd">rekoegymc.mcsh.gg</span> · جافا <bdi>1.16.2+</bdi> · بيدروك بورت <bdi>19132</bdi> · كراكد مسموح</p>
   </footer>
 
 </main>
